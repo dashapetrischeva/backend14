@@ -1,0 +1,65 @@
+[
+  {
+    "id": "d001",
+    "fullName": "Olena Kovalchuk",
+    "specialty": "Therapist",
+    "email": "olena.kov@example.com",
+    "phone": "+380501112233",
+    "room": "101",
+    "notes": "Works from 09:00 to 15:00"
+  },
+  {
+    "id": "d002",
+    "fullName": "Mykola Sydorenko",
+    "specialty": "Cardiologist",
+    "email": "mykola.syd@med.com",
+    "phone": "+380631234567",
+    "room": "202",
+    "notes": "Cardiology checkups on Mondays"
+  },
+  {
+    "id": "d003",
+    "fullName": "Anna Doroshenko",
+    "specialty": "Dermatologist",
+    "email": "anna.doro@gmail.com",
+    "phone": "+380673334455",
+    "room": "303",
+    "notes": ""
+  },
+  {
+    "id": "d004",
+    "fullName": "Ihor Lysenko",
+    "specialty": "Orthopedist",
+    "email": "lys.igor@hospital.ua",
+    "phone": "+380931122334",
+    "room": "104",
+    "notes": ""
+  },
+  {
+    "id": "d005",
+    "fullName": "Svitlana Honchar",
+    "specialty": "Neurologist",
+    "email": "svit.gonchar@gmail.com",
+    "phone": "+380682223344",
+    "room": "105",
+    "notes": ""
+  },
+  {
+    "id": "d868f062-6d09-43eb-9335-9c8c7f81db77",
+    "fullName": "Baba Halya",
+    "specialty": "General practitioner",
+    "room": "22",
+    "email": "ivan@example.com",
+    "phone": "333",
+    "notes": "33"
+  },
+  {
+    "id": "d97e16cf-a972-433c-9f7d-08a039b7ac61",
+    "fullName": "Serhii Bondarenko",
+    "specialty": "Pediatrician",
+    "email": "serhii.bond@med.com",
+    "phone": "+380671234890",
+    "room": "106",
+    "notes": "Works with children under 14"
+  }
+]

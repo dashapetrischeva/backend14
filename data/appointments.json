@@ -1,0 +1,156 @@
+[
+  {
+    "id": "a002",
+    "patientId": "p003",
+    "doctorId": "d003",
+    "date": "2025-07-29T11:37",
+    "reason": "Skin rash",
+    "status": "active",
+    "patient": null,
+    "doctor": {
+      "id": "d003",
+      "fullName": "Anna Doroshenko",
+      "specialty": "Dermatologist",
+      "email": "anna.doro@gmail.com",
+      "phone": "+380673334455",
+      "room": "303",
+      "notes": ""
+    }
+  },
+  {
+    "id": "a003",
+    "patientId": "p003",
+    "doctorId": "d002",
+    "date": "2025-08-02T10:30:00Z",
+    "reason": "Heart pain",
+    "status": "completed"
+  },
+  {
+    "id": "a004",
+    "patientId": "p005",
+    "doctorId": "d004",
+    "date": "2025-08-02T13:00:00Z",
+    "reason": "Knee pain",
+    "status": "completed"
+  },
+  {
+    "id": "a005",
+    "patientId": "p005",
+    "doctorId": "d001",
+    "date": "2025-08-03T09:00:00Z",
+    "reason": "General check-up",
+    "status": "scheduled"
+  },
+  {
+    "id": "a006",
+    "patientId": "p006",
+    "doctorId": "d002",
+    "date": "2025-08-03T11:30:00Z",
+    "reason": "High blood pressure",
+    "status": "scheduled"
+  },
+  {
+    "id": "a007",
+    "patientId": "p007",
+    "doctorId": "d005",
+    "date": "2025-08-04T09:30:00Z",
+    "reason": "Headache",
+    "status": "scheduled"
+  },
+  {
+    "id": "a008",
+    "patientId": "p008",
+    "doctorId": "d003",
+    "date": "2025-08-04T12:00:00Z",
+    "reason": "Allergy",
+    "status": "cancelled"
+  },
+  {
+    "id": "a009",
+    "patientId": "p009",
+    "doctorId": "d004",
+    "date": "2025-08-05T10:00:00Z",
+    "reason": "Fracture",
+    "status": "completed"
+  },
+  {
+    "id": "a010",
+    "patientId": "p010",
+    "doctorId": "d001",
+    "date": "2025-08-06T09:00:00Z",
+    "reason": "Cough",
+    "status": "scheduled"
+  },
+  {
+    "id": "a011",
+    "patientId": "p011",
+    "doctorId": "d005",
+    "date": "2025-08-06T10:00:00Z",
+    "reason": "Migraine",
+    "status": "scheduled"
+  },
+  {
+    "id": "a012",
+    "patientId": "p012",
+    "doctorId": "d002",
+    "date": "2025-08-06T11:00:00Z",
+    "reason": "Preventive check-up",
+    "status": "scheduled"
+  },
+  {
+    "id": "a013",
+    "patientId": "p013",
+    "doctorId": "d003",
+    "date": "2025-08-07T09:00:00Z",
+    "reason": "Skin redness",
+    "status": "scheduled"
+  },
+  {
+    "id": "a014",
+    "patientId": "p014",
+    "doctorId": "d002",
+    "date": "2025-08-07T11:00:00Z",
+    "reason": "Arrhythmia",
+    "status": "scheduled"
+  },
+  {
+    "id": "a015",
+    "patientId": "p015",
+    "doctorId": "d001",
+    "date": "2025-08-07T14:00:00Z",
+    "reason": "School medical check",
+    "status": "scheduled"
+  },
+  {
+    "id": "a016",
+    "patientId": "p016",
+    "doctorId": "d004",
+    "date": "2025-08-08T09:00:00Z",
+    "reason": "Back pain",
+    "status": "scheduled"
+  },
+  {
+    "id": "a017",
+    "patientId": "p017",
+    "doctorId": "d005",
+    "date": "2025-08-08T11:30:00Z",
+    "reason": "Hand tremor",
+    "status": "scheduled"
+  },
+  {
+    "id": "a018",
+    "patientId": "p018",
+    "doctorId": "d001",
+    "date": "2025-08-08T13:00:00Z",
+    "reason": "Cough",
+    "status": "scheduled"
+  },
+  {
+    "id": "6589ea84-7a67-4d4b-8985-b123809e1ee6",
+    "patientId": "p012",
+    "doctorId": "d005",
+    "date": "2026-03-05T09:30",
+    "reason": "Migraine",
+    "status": "completed"
+  }
+]
